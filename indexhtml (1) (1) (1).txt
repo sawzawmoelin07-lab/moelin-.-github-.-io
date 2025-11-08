@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>အင်ကျီရောင်းချရေး</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Pyidaungsu', 'Zawgyi-One', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f8f1e9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #d4a373, #b08968);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #8b5a2b;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffeb99;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: #8b5a2b;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            color: #d32f2f;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #8b5a2b;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 1rem;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #6d451f;
+        }
+
+        .contact {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #8b5a2b;
+            margin-bottom: 1rem;
+        }
+
+        .contact p {
+            margin: 0.5rem 0;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: #6d451f;
+            color: white;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            nav a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ရွှေအင်ကျီဆိုင်</h1>
+        <p>အရည်အသွေးမြင့် အင်ကျီများ ဈေးနှုန်းသင့်တင့်စွာ</p>
+    </header>
+
+    <nav>
+        <a href="#home">မူလစာမျက်နှာ</a>
+        <a href="#products">အင်ကျီများ</a>
+        <a href="#contact">ဆက်သွယ်ရန်</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="products">
+            <h2 style="text-align:center; color:#8b5a2b; margin-bottom:1.5rem;">ကျွန်ုပ်တို့၏ အင်ကျီများ</h2>
+
+            <div class="products">
+
+                <!-- အင်ကျီ ၁ -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x250/8b5a2b/ffffff?text=ပိုးထည်အင်ကျီ" alt="ပိုးထည်အင်ကျီ">
+                    <div class="product-info">
+                        <h3>ပိုးထည်အင်ကျီ (အမျိုးသမီး)</h3>
+                        <p class="price">၃၅,၀၀၀ ကျပ်</p>
+                        <p class="old-price">၄၅,၀၀၀ ကျပ်</p>
+                        <a href="#contact" class="btn">ဝယ်ယူရန်</a>
+                    </div>
+                </div>
+
+                <!-- အင်ကျီ ၂ -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x250/d4a373/ffffff?text=ချည်ထည်အင်ကျီ" alt="ချည်ထည်အင်ကျီ">
+                    <div class="product-info">
+                        <h3>ချည်ထည်အင်ကျီ (အမျိုးသား)</h3>
+                        <p class="price">၂၈,၀၀၀ ကျပ်</p>
+                        <a href="#contact" class="btn">ဝယ်ယူရန်</a>
+                    </div>
+                </div>
+
+                <!-- အင်ကျီ ၃ -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x250/b08968/ffffff?text=ပိုးချည်ရောအင်ကျီ" alt="ပိုးချည်ရောအင်ကျီ">
+                    <div class="product-info">
+                        <h3>ပိုးချည်ရောအင်ကျီ (အမျိုးသမီး)</h3>
+                        <p class="price">၄၀,၀၀၀ ကျပ်</p>
+                        <p class="old-price">၅၀,၀၀၀ ကျပ်</p>
+                        <a href="#contact" class="btn">ဝယ်ယူရန်</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>ဆက်သွယ်ရန်</h2>
+            <p>📞 ဖုန်း: 09-123-456789</p>
+            <p>📧 အီးမေးလ်: shweingyi@gmail.com</p>
+            <p>📍 လိပ်စာ: ရန်ကုန်မြို့၊ ဗိုလ်တထောင်ဈေး အဆောက်အဦး B-12</p>
+            <p>🕒 ဖွင့်ချိန်: မနက် ၉:၀၀ မှ ညနေ ၆:၀၀ အထိ</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 ရွှေအင်ကျီဆိုင်။ မူပိုင်ခွင့်ရှိသည်။</p>
+    </footer>
+
+</body>
+</html>
